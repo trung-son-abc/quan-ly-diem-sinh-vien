@@ -18,9 +18,9 @@ data = {
         "An", "Binh", "Chi", "Dung", "Ha",
         "Lan", "Minh", "Nam", "Phuc", "Trang"
     ],
-    "Chuyen_can": [8, 8.5, 7, 9.5, 8],
-    "Giua_ky": [7.5, 8, 7, 8.5, 7],
-    "Cuoi_ky": [8, 7.5, 8, 9, 8.5]
+    "Chuyen_can": [8, 8.5, 7, 9.5, 8 ,7,7,8,6,9],
+    "Giua_ky": [7.5, 8, 7, 8.5, 7,5,8,9,8,7],
+    "Cuoi_ky": [8, 7.5, 8, 9, 8.5,8,9,9,8,6]
 }
 
 df = pd.DataFrame(data)
